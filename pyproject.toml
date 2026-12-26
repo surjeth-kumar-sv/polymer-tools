@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polymer-tools"
+version = "0.1.0"
+description = "Rubber compounding and ASTM testing calculations for polymer engineers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "SURJETH KUMAR S V" }]
+keywords = ["polymer", "rubber", "compounding", "astm", "mdr", "vulcanization"]
+
+[project.scripts]
+polymer-tools = "polymer_tools.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
