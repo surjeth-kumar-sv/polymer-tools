@@ -25,6 +25,7 @@ print(cure_rate_index(ts2_min=1.56, t90_min=4.41))  # 35.1 /min
 - `compounding` — phr batch weights, formulation wt%
 - `cure` — MDR torque rise, CRI, reversion, cure-degree model (ASTM D5289)
 - `mechanical` — tensile (D412), tear (D624), elongation, ageing retention (D573)
+- `ageing` — Arrhenius accelerated-ageing lifetime estimation, acceleration factor, Q10
 
 ## Development
 ```bash
@@ -33,4 +34,4 @@ pytest -q
 ```
 
 ## Links
-- [My Portfolio](https://surjeth-boxy.pages.dev/) · [GitHub Profile](https://github.com/surjeth-kumar-sv)
+- [My Portfolio](https://surjeth-portfolio-polished.pages.dev/) · [GitHub Profile](https://github.com/surjeth-kumar-sv)
