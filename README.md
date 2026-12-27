@@ -27,6 +27,7 @@ print(cure_rate_index(ts2_min=1.56, t90_min=4.41))  # 35.1 /min
 - `mechanical` — tensile (D412), tear (D624), elongation, ageing retention (D573)
 - `ageing` — Arrhenius accelerated-ageing lifetime estimation, acceleration factor, Q10
 - `swelling` — Flory–Rehner crosslink density & Mc from equilibrium swelling (ASTM D6814)
+-  `reinforcement` — filler volume fraction, compound density, Guth-Gold modulus ratio
 
 ## Development
 ```bash
